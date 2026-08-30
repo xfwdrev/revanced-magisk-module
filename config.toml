@@ -1,5 +1,5 @@
 enable-module-update = true # set this to false if you do not want to receive updates for the module
-parallel-jobs = 1
+parallel-jobs = 16
 
 # add 'enabled = false' for not patching a specific app or remove it from the config
 # see https://github.com/j-hc/revanced-magisk-module/blob/main/CONFIG.md for more detailed explanations
@@ -8,38 +8,40 @@ parallel-jobs = 1
 
 [YouTube-Morphe]
 app-name = "YouTube"
-build-mode = "both"
+patches-version = "dev"
+cli-version = "dev"
+version = "experimental"
+build-mode = "module"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
 enable-update-checks = true
 
 [Music-Morphe]
 app-name = "Music"
-build-mode = "both"
-arch = "both"
+patches-version = "dev"
+cli-version = "dev"
+version = "experimental"
+build-mode = "module"
+arch = "arm64-v8a"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-music"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.youtube.music"
 enable-update-checks = true
 
 [Reddit-Morphe]
+enabled = false
 app-name = "Reddit"
-build-mode = "apk"
+build-mode = "module"
+patches-version = "dev"
+cli-version = "dev"
+version = "experimental"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/redditinc/reddit/"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.reddit.frontpage"
 dpi = "120-640dpi"
 enable-update-checks = true
 
-[GooglePhotos]
-build-mode = "both"
-patches-source = "RookieEnough/De-Vanced"
-rv-brand = "DeVanced"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
-archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.photos"
-enable-update-checks = true
-
 [Twitter]
-patches-source = "crimera/piko"
-patches-version = "dev"
+enabled = false
+patches-source = "crimera/piko-newx"
 rv-brand = "Piko"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.twitter.android"
 included-patches = "'NewX: Restore Twitter branding'"
